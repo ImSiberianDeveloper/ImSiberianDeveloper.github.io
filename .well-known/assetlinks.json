@@ -1,0 +1,12 @@
+﻿[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.jazzlab.testprojectpush",
+      "sha256_cert_fingerprints": [
+        "CF:4D:A0:5B:9A:A0:3A:AB:9B:A2:AE:1D:84:DE:40:0B:D1:AA:6F:98:E5:8F:00:1E:0D:57:DA:CC:FC:E8:09:85"
+      ]
+    }
+  }
+]

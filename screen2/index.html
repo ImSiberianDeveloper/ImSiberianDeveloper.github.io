@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Экран 2 — testProjectPush</title>
+    <style>
+        :root { color-scheme: light dark; }
+        body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 560px; margin: 0 auto; padding: 40px 20px; line-height: 1.5; }
+        h1 { font-size: 24px; margin: 0 0 12px; }
+        p { margin: 0 0 20px; opacity: .8; }
+        a.btn { display: block; padding: 16px 20px; margin-bottom: 12px; border-radius: 12px; text-decoration: none; font-weight: 600; text-align: center; background: #6650a4; color: #fff; }
+        a.btn.secondary { background: #4a4458; }
+        code { font-size: 13px; word-break: break-all; }
+        .hint { margin-top: 24px; font-size: 14px; opacity: .7; }
+    </style>
+</head>
+<body>
+    <h1>Экран 2 — testProjectPush</h1>
+    <p>Если приложение не открылось автоматически, нажмите кнопку ниже.</p>
+
+    <a class="btn" href="testprojectpush://screen2">Открыть в приложении</a>
+    <a class="btn secondary"
+       href="intent://screen2#Intent;scheme=testprojectpush;package=ru.jazzlab.testprojectpush;end">
+        Открыть через intent://
+    </a>
+
+    <p class="hint">
+        Диплинк: <code>https://ImSiberianDeveloper.github.io/screen2</code><br>
+        Резервный вариант через adb:<br>
+        <code>adb shell am start -a android.intent.action.VIEW -d "https://ImSiberianDeveloper.github.io/screen2"</code>
+    </p>
+</body>
+</html>
